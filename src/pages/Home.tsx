@@ -1,18 +1,27 @@
+
 import { Link } from "react-router-dom";
 
 function Home() {
   return (
     <main>
-      <p>Hello, welcome to the home page!</p>
-      <h1>I am Kyla Mae Regala</h1>
-      <h2>BSIT Student</h2>
-      
+      <p>Hello, Dear Visitor!</p>
+
+      <h1>I'm Kyla Mae Regala</h1>
+
+      <h2>BSIT Student | Aspiring IT Professional</h2>
+
       <p>
-        I am a student of Cebu Technological University Danao Campus. I am currently pursuing a degree in Bachelor of Science in Information Technology. I have a passion for web development and I am always eager to learn new technologies and improve my skills. I am also interested in UI/UX design and I enjoy creating user-friendly interfaces. In my free time, I like to read tech blogs, watch tutorials, and work on personal projects to enhance my knowledge and experience in the field of web development.
+        I enjoy creating functional and user-friendly web applications
+        while continuously learning and improving my technical skills.
       </p>
-      <Link to="/projects">View My Projects</Link>
+
+      <div className="home-buttons">
+        <Link to="/projects">View My Projects →</Link>
+      </div>
+
+      <p>Currently learning • Building • Growing</p>
     </main>
   );
 }
 
-export default Home;    
+export default Home;
