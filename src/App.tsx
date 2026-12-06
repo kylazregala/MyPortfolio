@@ -5,7 +5,7 @@ import Contact from "./pages/Contact";
 import Home from "./pages/Home";
 import Projects from "./pages/Projects";
 import Footer from "./components/Footer";
-import GuestBook from "./pages/Guestbook";
+import GuestBook from "./pages/GuestBook";
 
 function App () {
   return (
