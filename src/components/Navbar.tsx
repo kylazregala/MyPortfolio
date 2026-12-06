@@ -4,7 +4,7 @@ function Navbar() {
   return (
 
     <nav> 
-        <strong>Kyla Mae Regala</strong>
+        <strong>My Portfolio</strong>
 
         <div>
             <NavLink to="/">Home</NavLink>
